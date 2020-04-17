@@ -1,1 +1,1 @@
-Welcome to the Endore Wiki wiki!
+Welcome to the Endore Wiki!
